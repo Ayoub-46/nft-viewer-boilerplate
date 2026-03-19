@@ -1,0 +1,16 @@
+{
+  "name": "nft-viewer-boilerplate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/frontend",
+    "anvil": "npm run anvil --workspace=packages/contracts",
+    "deploy:local": "npm run deploy:local --workspace=packages/contracts"
+  }
+}
